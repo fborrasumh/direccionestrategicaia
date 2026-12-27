@@ -15,4 +15,5 @@ version: "2.0.0"
 date-released: "2026-12-27"
 url: "https://fborrasumh.github.io/direccionestrategicaia/"
 repository-code: "https://github.com/fborrasumh/direccionestrategicaia"
+doi: "10.5281/zenodo.25684263"
 license: MIT

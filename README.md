@@ -4,6 +4,8 @@ Laboratorio, consejo de administración por voz y práctica adaptativa para **Di
 
 **Usar la app:** https://fborrasumh.github.io/direccionestrategicaia/
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25684263.svg)](https://doi.org/10.5281/zenodo.25684263)
+
 **Idiomas:** español (por defecto), inglés y portugués; selector en la barra superior (o `?lang=en` / `?lang=pt` en la URL).
 
 > **Versión 2.0, contenido pendiente de revisión.** Cuatro de las 20 preguntas vienen de la v1.0 y las revisó su autor. Las otras 16, las empresas, los consejeros, los personajes y los informes se han redactado con IA para esta versión, a partir del programa de la asignatura, y aún no los ha revisado el profesorado.
@@ -56,7 +58,7 @@ La v1.0 está en https://github.com/karelita20/direccionestrategicaia. El progra
 
 ## Cómo citar
 
-Salgado Vargas, C. K. y Borrás Rocher, F. (2026). *DirecciónEstrategicaIA* (v2.0.0) [Software]. https://fborrasumh.github.io/direccionestrategicaia/
+Salgado Vargas, C. K. y Borrás Rocher, F. (2026). *DirecciónEstrategicaIA* (v2.0.0) [Software]. DOI: [10.5281/zenodo.25684263](https://doi.org/10.5281/zenodo.25684263)
 
 ## Licencia
 
