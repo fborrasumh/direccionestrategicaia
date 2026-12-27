@@ -1,0 +1,66 @@
+{
+ "slug": "direccionestrategicaia",
+ "name": "DirecciónEstrategicaIA",
+ "version": "2.0.0",
+ "tagline": "Diseña una estrategia de talento y defiéndela ante el consejo",
+ "description": "Diseña una estrategia de recursos humanos, mira sus consecuencias en un simulador y defiéndela por voz ante un consejo de administración. Dirección estratégica de recursos humanos.",
+ "eyebrow": "Dirección estratégica de recursos humanos · Universidad Autónoma del Estado de México",
+ "h1": "Diseña tu estrategia de talento y *defiéndela ante el consejo*",
+ "lede": "Decide durante tres años en una empresa simulada, ve las consecuencias y preséntate, con tu voz, ante cinco consejeros que repreguntan y votan. El código contrasta cada cifra que dices con tu expediente. Funciona sin clave de IA.",
+ "logo_icon": "target",
+ "ia": true,
+ "lang": "es",
+ "langs": [
+  "es",
+  "en",
+  "pt"
+ ],
+ "modules": [
+  "00-utils",
+  "10-persist",
+  "20-providers",
+  "30-verify",
+  "60-nav",
+  "65-i18n",
+  "70-report"
+ ],
+ "app_js": [
+  "i18n.js",
+  "curriculum.js",
+  "motor.js",
+  "sim.js",
+  "consejo.js",
+  "conversa.js",
+  "auditoria.js",
+  "voz.js",
+  "app.js"
+ ],
+ "i18n": {
+  "en": {
+   "title": "DirecciónEstrategicaIA · Design a talent strategy and defend it before the board",
+   "eyebrow": "Strategic human resource management · Universidad Autónoma del Estado de México",
+   "h1": "Design your talent strategy and *defend it before the board*",
+   "lede": "Make decisions for three years in a simulated company, see the consequences and speak, with your own voice, to five directors who press you and vote. The code checks every figure you say against your dossier. It works without an AI key."
+  },
+  "pt": {
+   "title": "DirecciónEstrategicaIA · Desenhe uma estratégia de talento e defenda-a perante o conselho",
+   "eyebrow": "Direção estratégica de recursos humanos · Universidad Autónoma del Estado de México",
+   "h1": "Desenhe a sua estratégia de talento e *defenda-a perante o conselho*",
+   "lede": "Decida durante três anos numa empresa simulada, veja as consequências e apresente-se, com a sua voz, a cinco conselheiros que insistem e votam. O código confronta cada número que diz com o seu dossiê. Funciona sem chave de IA."
+  }
+ },
+ "authors": [
+  {
+   "name": "Christian Karel Salgado Vargas",
+   "orcid": "0000-0003-3311-9131",
+   "affiliation": "Universidad Autónoma del Estado de México",
+   "initials": "CK"
+  },
+  {
+   "name": "Fernando Borrás Rocher",
+   "orcid": "0000-0002-5519-4573",
+   "affiliation": "Universidad Miguel Hernández de Elche",
+   "initials": "FB"
+  }
+ ]
+}

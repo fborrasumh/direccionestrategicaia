@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo con estos metadatos."
+title: "DirecciónEstrategicaIA"
+type: software
+authors:
+  - family-names: "Salgado Vargas"
+    given-names: "Christian Karel"
+    affiliation: "Universidad Autónoma del Estado de México"
+    orcid: "https://orcid.org/0000-0003-3311-9131"
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+version: "2.0.0"
+date-released: "2026-12-27"
+url: "https://fborrasumh.github.io/direccionestrategicaia/"
+repository-code: "https://github.com/fborrasumh/direccionestrategicaia"
+license: MIT
